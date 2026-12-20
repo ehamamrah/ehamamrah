@@ -39,16 +39,6 @@ I design, build and scale backend systems, APIs and cloud-native applications, a
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/ehamamrah">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ehamamrah&show_icons=true&theme=vue-dark&count_private=true&hide_border=true" alt="Elayan's GitHub Stats" />
-  </a>
-</p>
-
----
-
 ## 🛠️ My Skills
 
 ### 👉 Languages & Frameworks
