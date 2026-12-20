@@ -13,10 +13,7 @@
 ### 🌟 About Me
 I design, build and scale backend systems, APIs and cloud-native applications, and I lead the teams that run them. My path went from full-stack web applications to backend architecture, technical leadership and, most recently, platform data systems and AI-driven tooling, with performance, reliability and cost always in view.
 
-- 🏗️ Run data systems at scale: **300+ database instances** (MySQL, PostgreSQL) and **100+ caching clusters** (Redis), covering design, scaling, performance tuning and upgrades.
-- ⚡ Introduced **ClickHouse with Kafka CDC streaming** to replace legacy read replicas, cutting query time and infrastructure cost by **40–60%**.
-- 🤖 Built an **LLM-powered operations agent** that lets engineers query system health, get scaling recommendations and trigger routine operations in natural language.
-- ☁️ Automation-first: Infrastructure as Code (Terraform, CloudFormation), AWS Lambda, Python tooling and GitHub Actions pipelines that remove recurring manual work.
+- ☁️ Automation-first: Infrastructure as Code (Terraform, CloudFormation), Python tooling and GitHub Actions pipelines that remove recurring manual work.
 - 👥 Tech Lead and mentor: set technical direction, run design and code reviews, build hiring and onboarding programs, and turn ambiguous requirements into clear execution plans.
 
 ---
@@ -47,11 +44,9 @@ I design, build and scale backend systems, APIs and cloud-native applications, a
 <p align="center">
   <a href="https://github.com/ehamamrah">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ehamamrah&show_icons=true&theme=vue-dark&count_private=true&hide_border=true" alt="Elayan's GitHub Stats" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=ehamamrah&layout=compact&theme=vue-dark&hide_border=true" alt="Top Languages" />
+    <img height="180em" src="./assets/top-languages.svg" alt="Most Used Languages: Ruby, Python, SQL, HTML &amp; CSS" />
   </a>
 </p>
-
-> **Note:** Top languages only show which languages I have the most public code in on GitHub, not my skill level.
 
 ---
 
@@ -63,19 +58,12 @@ I design, build and scale backend systems, APIs and cloud-native applications, a
     <a href="https://rubyonrails.org/"><img alt="Ruby on Rails" src="https://img.shields.io/badge/Ruby_on_Rails-D30001?logo=rubyonrails&logoColor=white"></a>
     <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"></a>
     <a href="https://www.djangoproject.com/"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white"></a>
-    <a href="https://go.dev/"><img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white"></a>
-    <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white"></a>
-    <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"></a>
-    <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"></a>
-    <a href="https://react.dev/"><img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB"></a>
-    <a href="https://nextjs.org/"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white"></a>
 </p>
 
 ### 👉 Cloud & Infrastructure
 <p align="left">
     <a href="https://aws.amazon.com/"><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white"></a>
-    <a href="https://aws.amazon.com/lambda/"><img alt="AWS Lambda" src="https://img.shields.io/badge/AWS_Lambda-FF9900?logo=awslambda&logoColor=white"></a>
-    <a href="https://aws.amazon.com/cloudwatch/"><img alt="CloudWatch" src="https://img.shields.io/badge/CloudWatch-FF4F8B?logo=amazoncloudwatch&logoColor=white"></a>
+    <a href="https://aws.amazon.com/rds/"><img alt="Managed RDS" src="https://img.shields.io/badge/Managed_RDS-527FFF?logo=amazonrds&logoColor=white"></a>
     <a href="https://www.terraform.io/"><img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white"></a>
     <a href="https://aws.amazon.com/cloudformation/"><img alt="CloudFormation" src="https://img.shields.io/badge/CloudFormation-FF4F8B?logo=amazonwebservices&logoColor=white"></a>
     <a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"></a>
