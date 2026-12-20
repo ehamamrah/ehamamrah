@@ -44,7 +44,7 @@ I design, build and scale backend systems, APIs and cloud-native applications, a
 <p align="center">
   <a href="https://github.com/ehamamrah">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ehamamrah&show_icons=true&theme=vue-dark&count_private=true&hide_border=true" alt="Elayan's GitHub Stats" />
-    <img height="180em" src="./assets/top-languages.svg" alt="Most Used Languages: Ruby, Python, SQL, HTML &amp; CSS" />
+    <img height="180em" src="https://raw.githubusercontent.com/ehamamrah/ehamamrah/main/assets/top-languages.svg" alt="Most Used Languages: Ruby, Python, SQL, HTML &amp; CSS" />
   </a>
 </p>
 
